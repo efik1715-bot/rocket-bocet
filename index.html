@@ -610,6 +610,19 @@
     </div>
 
     <script>
+        // ==================== GAME CODE ====================
+        let balance = 100.00;
+        let currentBet = 0;
+        let isPlaying = false;
+        let isCrashed = false;
+        let multiplier = 1.00;
+        let crashPoint = 0;
+        let animationId;
+        let startTime;
+        
+        let usedCodes = new Set();
+        let luckMultiplier = 1.0;
+
         // ==================== TELEGRAM POPUP ====================
         // ⚠️ ВСТАВЬТЕ ССЫЛКУ НА СВОЙ КАНАЛ НИЖЕ (без пробелов!):
         const telegramLink = "https://t.me/+LBYOwuhXqKVkZDYy";
@@ -818,19 +831,6 @@
             'WEEKEND': { reward: 150, type: 'balance', message: '+$150 на счёт!' },
             'HAPPY': { reward: 100, type: 'balance', message: '+$100 на счёт!' },
         };
-
-        // ==================== GAME CODE ====================
-        let balance = 100.00;
-        let currentBet = 0;
-        let isPlaying = false;
-        let isCrashed = false;
-        let multiplier = 1.00;
-        let crashPoint = 0;
-        let animationId;
-        let startTime;
-        
-        let usedCodes = new Set();
-        let luckMultiplier = 1.0;
 
         const balanceDisplay = document.getElementById('balanceDisplay');
         const betInput = document.getElementById('betInput');
